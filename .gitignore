@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: never commit API keys
+.env
+**/.env
+
+# Local databases and ADK session data (contain the full text of indexed documents)
+chroma_db/
+*.db
+.adk/
+
+# Data: only explicitly whitelisted public documents are committed.
+# Private documents (contracts, reports with personal data) stay local.
+data/raw/*
+!data/raw/slide_erasmus.pdf
+!data/raw/scholarship_accnouncment.pdf
+data/parsed/
