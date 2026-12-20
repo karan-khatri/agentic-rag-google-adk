@@ -1,0 +1,23 @@
+# Agent framework + model access
+google-adk==2.17.1
+litellm==1.106.2
+mcp==2.4.0
+python-dotenv==1.2.4
+
+# Retrieval
+chromadb==1.5.9
+ollama==0.6.5
+
+# PDF parsing
+pymupdf==2.3
+
+# Web search fallback
+ddgs==9.16.1
+
+# OpenTelemetry pinned to one release: chromadb's exporter must match the
+# SDK version that google-adk installs, otherwise `import chromadb` fails.
+opentelemetry-api==1.45.2
+opentelemetry-sdk==1.45.2
+opentelemetry-proto==1.45.2
+opentelemetry-exporter-otlp-proto-common==1.45.2
+opentelemetry-exporter-otlp-proto-grpc==1.45.2
